@@ -196,3 +196,5 @@ Do not put one lane's edits on another lane's branch. `demo-payments` and `demo-
 ## Deadline
 
 Submission closes 14 November 2026, 23:59 UTC.
+
+Go-to-market notes (not engineering) live in ATLAS.md, GTM.md and LOG.md; coding agents can ignore them.
